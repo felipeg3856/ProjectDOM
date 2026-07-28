@@ -1,0 +1,8 @@
+.destaque{
+    color: rgb(0, 68, 255);
+    font-weight: bold;
+}
+
+.ativo{
+    background-color: rgb(51, 255, 0);
+}
